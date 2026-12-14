@@ -50,5 +50,4 @@ cli/service-account*.json
 service-account.json
 **/service-account*.json
 *-firebase-adminsdk-*.json
-.env
-.env.local
+config.bat
